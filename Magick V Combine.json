@@ -1,0 +1,12 @@
+{
+  "title": "Magick V Combine",
+  "index": 3,
+  "exe": "pwsh",
+  "param": "-c magick {path} -append '{parent}/{name0}_combined.webp'",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 4,
+  "acceptMultipleFilesFlag": 2,
+  "pathDelimiter": " ",
+  "paramForMultipleFiles": "",
+  "showWindowFlag": 0
+}

@@ -1,0 +1,15 @@
+{
+  "title": "SHA256",
+  "index": 0,
+  "exe": "pwsh",
+  "param": "-noe -c Get-FileHash -LiteralPath '{path}' | Format-List",
+  "icon": "\"C:\\Program Files\\PowerShell\\7\\pwsh.exe\",0",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 4,
+  "acceptExts": "*",
+  "acceptFileRegex": "",
+  "acceptMultipleFilesFlag": 2,
+  "pathDelimiter": "','",
+  "paramForMultipleFiles": "",
+  "showWindowFlag": 0
+}

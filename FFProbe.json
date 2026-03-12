@@ -1,0 +1,11 @@
+{
+  "title": "FFProbe",
+  "index": 0,
+  "exe": "pwsh",
+  "param": "-noe -c ffprobe -hide_banner '{path}'",
+  "icon": "\"W:\\Dev\\Icons\\Applications\\ffmpeg.png\"",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 4,
+  "acceptMultipleFilesFlag": 1,
+  "showWindowFlag": 0
+}

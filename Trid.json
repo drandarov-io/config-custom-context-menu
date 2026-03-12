@@ -1,0 +1,11 @@
+{
+  "title": "Trid",
+  "index": 0,
+  "exe": "pwsh",
+  "param": "-noe -c \"trid -d F:\\Tools\\analysis\\trid\\triddefs.trd '{path}'\"",
+  "acceptDirectoryFlag": 7,
+  "acceptFileFlag": 4,
+  "acceptMultipleFilesFlag": 2,
+  "pathDelimiter": "' '",
+  "showWindowFlag": 0
+}

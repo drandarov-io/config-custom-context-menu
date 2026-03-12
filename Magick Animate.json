@@ -1,0 +1,12 @@
+{
+  "title": "Magick Animate",
+  "index": 3,
+  "exe": "pwsh",
+  "param": "-c magick -delay 200 {path} '{parent}/{name0}_animated.webp'",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 4,
+  "acceptMultipleFilesFlag": 2,
+  "pathDelimiter": " ",
+  "paramForMultipleFiles": "",
+  "showWindowFlag": 0
+}
