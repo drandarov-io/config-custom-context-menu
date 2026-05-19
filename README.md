@@ -13,6 +13,7 @@ Each `*.json` file defines one context menu action.
 | `SHA256` | Computes the SHA-256 hash of the selected files individually. | Uses PowerShell `Get-FileHash`. |
 | `Trid` | Identifies file type with TrID and the local `triddefs.trd` database. | Accepts files and directories. |
 | `ShareX Editor` | Opens the selected file in ShareX image editor mode. | Runs `ShareX.exe -ImageEditor <file>` directly. |
+| `ShareX Pin` | Pins the selected file on the screen using ShareX PinToScreen action. | Runs `ShareX.exe -PinToScreen <file>` directly. |
 
 ## Notes
 

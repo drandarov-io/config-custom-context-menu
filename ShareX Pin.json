@@ -1,0 +1,11 @@
+{
+  "title": "ShareX Pin",
+  "index": 0,
+  "exe": "C:\\Program Files\\ShareX\\ShareX.exe",
+  "param": "-PinToScreen \"{path}\"",
+  "icon": "\"C:\\Program Files\\ShareX\\ShareX.exe\",0",
+  "acceptDirectoryFlag": 0,
+  "acceptFileFlag": 4,
+  "acceptMultipleFilesFlag": 1,
+  "showWindowFlag": 0
+}
